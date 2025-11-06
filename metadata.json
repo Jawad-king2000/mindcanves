@@ -1,0 +1,7 @@
+{
+  "name": "MindCanvas",
+  "description": "An AI-powered web app that helps users organize their ideas and projects into visual mind maps. It uses the Google Gemini API to analyze text and generate a structured, visually appealing mind map in a calm, minimalist style.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
